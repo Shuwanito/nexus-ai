@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pide tu demo gratis — Nexus AI Corp</title>
+<meta name="description" content="Dinos cuál es tu web y te preparamos una demo de un agente de IA que responde a tus clientes con lo que ya publicas. Gratis y sin compromiso.">
+<link rel="canonical" href="https://shuwanito.github.io/nexus-ai/pide-tu-demo.html">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#1a1a2e;background:#f8f9fa;line-height:1.6}
+a{color:#302b63}
+header{background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);color:#fff;padding:24px 20px 56px}
+.caja{max-width:640px;margin:0 auto}
+header a{color:#fff}
+h1{font-size:2.1em;line-height:1.2;margin:28px 0 12px}
+header p{margin:0;font-size:1.1em}
+main{padding:0 20px 48px}
+.tarjeta{background:#fff;border-radius:12px;box-shadow:0 2px 15px rgba(0,0,0,.1);padding:28px;margin-top:-32px}
+.campo{margin:0 0 20px}
+label{display:block;font-weight:600;margin-bottom:6px}
+.ayuda{font-size:.9em;color:#555b6b;margin:6px 0 0}
+input[type=text],input[type=url],textarea{width:100%;font:inherit;color:inherit;padding:12px;border:1px solid #767b8a;border-radius:8px;background:#fff}
+:focus-visible{outline:3px solid #007a62;outline-offset:2px}
+[aria-invalid=true]{border:2px solid #b3261e}
+.error{color:#b3261e;font-size:.95em;margin:6px 0 0}
+.error:empty{display:none}
+.permiso{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start}
+.permiso input{width:22px;height:22px;margin:2px 0 0}
+.permiso label{font-weight:400;margin:0}
+button{font:inherit;font-weight:700;border-radius:8px;padding:14px 24px;min-height:48px;cursor:pointer;border:2px solid #00d4aa;background:#00d4aa;color:#0f0c29}
+button.otro{background:#fff;border-color:#302b63;color:#302b63}
+#listo{margin-top:28px;border-top:1px solid #d5d8e0;padding-top:20px}
+#listo h2{margin:0 0 8px;font-size:1.3em}
+#listo textarea{font-size:.95em}
+section.datos{font-size:.95em;margin-top:32px}
+section.datos h2{font-size:1.15em}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="caja">
+<a href="index.html">Nexus AI Corp</a>
+<h1>Pide tu demo gratis</h1>
+<p>Dinos cuál es tu web. Preparamos un agente de IA que responde con lo que ya publicas y te enviamos el enlace para verlo.</p>
+</div></header>
+<main><div class="caja">
+<div class="tarjeta">
+<noscript><p>Este formulario necesita JavaScript. También puedes escribirnos a <a href="mailto:nexusaicorp@gmail.com">nexusaicorp@gmail.com</a> con el nombre de tu empresa y tu web.</p></noscript>
+<form id="f" novalidate>
+<div class="campo"><label for="empresa">Nombre de tu empresa</label>
+<input type="text" id="empresa" autocomplete="organization" maxlength="120" required aria-describedby="e-empresa"><p class="error" id="e-empresa"></p></div>
+<div class="campo"><label for="web">Página web</label>
+<input type="url" id="web" inputmode="url" autocomplete="url" placeholder="www.tuempresa.es" maxlength="200" required aria-describedby="e-web"><p class="error" id="e-web"></p></div>
+<div class="campo"><label for="dudas">¿Qué te preguntan más tus clientes? (opcional)</label>
+<textarea id="dudas" rows="3" maxlength="600" aria-describedby="a-dudas"></textarea><p class="ayuda" id="a-dudas">Por ejemplo: horarios, precios o cómo pedir cita.</p></div>
+<div class="campo"><div class="permiso"><input type="checkbox" id="permiso" required aria-describedby="e-permiso">
+<label for="permiso">Quiero que Nexus AI Corp prepare la demo, la publique en una dirección web propia y me escriba por correo con el enlace y su oferta comercial.</label></div><p class="error" id="e-permiso"></p></div>
+<button type="submit">Preparar mi solicitud</button>
+<p class="ayuda">Se abrirá tu programa de correo con la solicitud escrita. No nos llega nada hasta que tú la envíes.</p>
+</form>
+<div id="listo" hidden>
+<h2 id="t-listo" tabindex="-1">Falta un paso: envía el correo</h2>
+<p>Si tu programa de correo no se ha abierto, copia este texto y envíalo a <a id="enlace" href="mailto:nexusaicorp@gmail.com">nexusaicorp@gmail.com</a>.</p>
+<label for="texto">Texto de la solicitud</label>
+<textarea id="texto" rows="11" readonly></textarea>
+<p><button type="button" class="otro" id="copiar">Copiar el texto</button> <span id="estado" role="status"></span></p>
+</div>
+</div>
+<section class="datos" aria-labelledby="t-datos">
+<h2 id="t-datos">Qué hacemos con tus datos</h2>
+<p><strong>Responsable:</strong> Juan Manuel Duque (Nexus AI Corp), <a href="mailto:nexusaicorp@gmail.com">nexusaicorp@gmail.com</a>.</p>
+<p><strong>Para qué:</strong> preparar y publicar la demo y escribirte sobre ella y nuestra oferta. La base legal es tu consentimiento.</p>
+<p><strong>Con quién:</strong> usamos Gmail (Google) para el correo y GitHub para publicar la demo, que cualquiera con la dirección puede ver. No vendemos tus datos.</p>
+<p><strong>Cuánto tiempo:</strong> hasta que nos pidas la baja. Después solo guardamos tu dirección para no volver a escribirte.</p>
+<p><strong>Tus derechos:</strong> puedes retirar el permiso respondiendo STOP, y pedir acceso, rectificación, supresión, oposición, limitación o portabilidad en ese correo. También puedes reclamar ante la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</p>
+</section>
+</div></main>
+<script>
+(function(){
+var PARA='nexusaicorp@gmail.com',VERSION='2026-12-16';
+var $=function(i){return document.getElementById(i)};
+function web(v){v=v.trim();if(!v)return '';if(!/^https?:\/\//i.test(v))v='https://'+v;
+ try{var u=new URL(v);return /^https?:$/.test(u.protocol)&&/^[^.\s]+(\.[^.\s]+)+$/.test(u.hostname)?u.href:''}catch(e){return ''}}
+function marca(id,msg){$('e-'+id).textContent=msg;if(msg)$(id).setAttribute('aria-invalid','true');else $(id).removeAttribute('aria-invalid');return !msg}
+function linea(v){return v.replace(/\s+/g,' ').trim()}
+$('f').addEventListener('submit',function(ev){
+ ev.preventDefault();
+ var emp=linea($('empresa').value),w=web($('web').value),mal=[];
+ if(!marca('empresa',emp?'':'Escribe el nombre de tu empresa.'))mal.push('empresa');
+ if(!marca('web',w?'':'Escribe la dirección de tu web, por ejemplo www.tuempresa.es.'))mal.push('web');
+ if(!marca('permiso',$('permiso').checked?'':'Necesitamos tu permiso para preparar la demo y escribirte.'))mal.push('permiso');
+ if(mal.length){$('listo').hidden=true;$(mal[0]).focus();return}
+ var dudas=linea($('dudas').value);
+ var t=['SOLICITUD DE DEMO','','Empresa: '+emp,'Web: '+w].concat(dudas?['Lo que más preguntan: '+dudas]:[],
+  ['','Permiso: '+linea(document.querySelector('label[for=permiso]').textContent),'Fecha: '+new Date().toISOString(),'Versión del texto: '+VERSION]).join('\n');
+ var url='mailto:'+PARA+'?subject='+encodeURIComponent('Solicitud de demo: '+emp)+'&body='+encodeURIComponent(t.replace(/\n/g,'\r\n'));
+ $('texto').value=t;$('enlace').href=url;$('estado').textContent='';$('listo').hidden=false;$('t-listo').focus();
+ window.location.href=url;
+});
+$('copiar').addEventListener('click',function(){
+ var ok=function(){$('estado').textContent='Texto copiado.'},no=function(){$('texto').focus();$('texto').select();$('estado').textContent='Texto seleccionado: cópialo con el teclado o el menú.'};
+ if(navigator.clipboard)navigator.clipboard.writeText($('texto').value).then(ok,no);else no();
+});
+})();
+</script>
+</body>
+</html>
